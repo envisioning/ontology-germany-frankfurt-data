@@ -4879,23 +4879,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1998-07",
-          "event": "Swaminathan, Smith and Sadeh published a multi-agent framework for modeling supply chain dynamics (reusable agent types, control elements, interaction protocols). It was a design for simulation and decision support.",
-          "confidence": "low",
-          "source": {
-            "url": "https://publications.ri.cmu.edu/modeling-supply-chain-dynamics-a-multiagent-approach",
-            "title": "Modeling Supply Chain Dynamics: A Multiagent Approach"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2003-08",
-          "event": "First Trading Agent Competition for Supply Chain Management (IJCAI, Acapulco). Six autonomous software agents each bought components, scheduled PC assembly and sold to customers in a simulated supply chain. Agents were ranked by profit over 220 simulated days.",
+          "reached_on": "1993",
+          "event": "Tuomas Sandholm reported TRACONET, a distributed system in which agents for the dispatch centres of different transport companies automatically coordinated vehicle routing by bidding for deliveries, with test results on real data.",
           "confidence": "medium",
           "source": {
-            "url": "https://sigecom.hosting.acm.org/exchanges/volume_4/4.3-note.html",
-            "title": "SIGecom Exchanges Vol. 4.3, editor's note on the TAC SCM 2003 papers"
+            "url": "https://mlanthology.org/aaai/1993/sandholm1993aaai-implementation",
+            "title": "An Implementation of the Contract Net Protocol Based on Marginal Cost Calculations (AAAI 1993)"
           }
         },
         {
@@ -5260,12 +5250,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1986-06",
-          "event": "Crainic and Rousseau published a multicommodity, multimode freight network optimization framework, solved by decomposition and column generation, with experimental results on a rail application.",
+          "reached_on": "1968-09",
+          "event": "Roberts, Kresge and Meyer of the Harvard Transport Research Program reported a computer model that routed commodities over a multimodal transport network along minimum perceived-cost paths, applied to Colombia.",
           "confidence": "medium",
           "source": {
-            "url": "https://ideas.repec.org/a/eee/transb/v20y1986i3p225-242.html",
-            "title": "Multicommodity, multimode freight transportation: A general modeling and algorithmic framework for the service network design problem"
+            "url": "https://documents1.worldbank.org/curated/en/239341468741362674/txt/multi0page.txt",
+            "title": "Transport Network Model (World Bank Economics Department Working Paper No. 61, based on Chapter 4 of the Harvard report of September 1968)"
           }
         },
         {
@@ -6501,6 +6491,78 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980",
+          "event": "Brazilian chemical engineer Expedito Parente patented his biodiesel and biokerosene inventions, applying plant-derived fuel to aviation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Biokerosene from Expedito Parente's work was tested on a flight of about 1,000 kilometres in a Brazilian-made aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-12-08",
+          "event": "Ahead of Continental's trial flight, Flightglobal reported that laboratory and ground-based jet engine performance tests of the biofuel had been carried out.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/continental-fixes-date-for-biofuel-737-trial-flight/84282.article",
+            "title": "Continental fixes date for biofuel 737 trial flight"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2008-12-30",
+          "event": "Air New Zealand flew a Boeing 747-400 for two hours with one engine running on a 50-50 blend of jatropha-based fuel and standard jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/air-new-zealand-touts-positive-results-in-biofuel-testing/86677.article",
+            "title": null
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2011-06-29",
+          "event": "KLM carried 171 paying-route passengers from Amsterdam to Paris on a Boeing 737-800 fuelled partly with biokerosene.",
+          "confidence": "high",
+          "source": {
+            "url": "https://flightglobal.com/klm-operates-first-scheduled-biofuel-flight-from-amsterdam/100972.article",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-07-01",
+          "event": "ASTM approved a revision of its D7566 jet fuel standard that allows up to 50% fuel made from hydroprocessed plant oils and animal fats (HEFA) in commercial jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://eponline.com/articles/2011/07/05/aviation-fuels-can-now-include-bioderived-constituents.aspx",
+            "title": "Aviation Fuels Can Now Include Bioderived Constituents"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10-22",
+          "event": "EASA's first ReFuelEU report showed that 25 fuel suppliers provided sustainable aviation fuel to 33 EU airports in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-report-sustainable-aviation-fuel-scale-progress",
+            "title": null
+          }
+        }
       ]
     },
     "tech:solar-car-park-canopies-fd55f167-a273-4e1f-ae83-73eba26ef523": {
@@ -6594,33 +6656,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "level": 3,
+          "reached_on": "1969",
+          "event": "SRI published a film of experiments with Shakey, a mobile robot that carried a TV camera and other sensors and planned its own actions.",
           "confidence": "low",
           "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
+            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+            "title": "Shakey the robot"
           }
         },
         {
